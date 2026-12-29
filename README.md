@@ -1,8 +1,12 @@
 # GLIDEHOUSE: The Grip Shift
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/UbeAn1/glidehouse/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/UbeAn1/glidehouse/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 A top-down 2D curling game you can open straight in a desktop browser: read the ice, pick the weight, sweep it home.
 
-Built for the make.fun bounty [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125).
+Built for the make.fun bounty [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) (also at [make.fun](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)).
 
 ## The Game
 
