@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover", "query": "shot=cover&seed=7" },
+  { "name": "2-aim", "query": "shot=aim&seed=7" },
+  { "name": "3-sweep", "query": "shot=sweep&seed=7" },
+  { "name": "4-end", "query": "shot=end&seed=7" }
+]

@@ -1,0 +1,10 @@
+# local build output (produced by `node main.ts`), never committed
+/out/
+
+# harness session log written into the working directory by the agent runtime
+.buildsession/
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
